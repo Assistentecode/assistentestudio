@@ -4,9 +4,11 @@ const Navbar = () => {
   return (
     <header className="flex items-center justify-between p-4 bg-background text-white">
        <div className="md:hidden">
-        <span className="text-2xl font-bold bg-primary text-white px-3 py-1 rounded font-bebas">
-          Esplay
-        </span>
+        <img 
+          src="https://assistente.app/wp-content/uploads/2025/10/Logo-AS-icone-branco.png" 
+          alt="Assistente Studio Logo" 
+          className="h-8 w-8 rounded-full object-cover"
+        />
       </div>
       <div className="relative flex-1 max-w-xs ml-auto">
         <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" size={20} />

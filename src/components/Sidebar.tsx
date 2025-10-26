@@ -21,8 +21,8 @@ const Sidebar = ({ isExpanded, setIsExpanded }: SidebarProps) => {
     { icon: <Crown size={20} />, name: 'Planos', path: '/planos' },
   ];
 
-  const logoOpen = "https://esplay.com.br/wp-content/uploads/2025/10/Logo-Esplay-01.png";
-  const logoClosed = "https://esplay.com.br/wp-content/uploads/2025/08/Icon-Esplay.jpg";
+  const logoOpen = "https://assistente.app/wp-content/uploads/2025/10/Logo-Assistente-Studio-Branco.png";
+  const logoClosed = "https://assistente.app/wp-content/uploads/2025/10/Logo-AS-icone-branco.png";
 
   return (
     <aside
@@ -37,7 +37,7 @@ const Sidebar = ({ isExpanded, setIsExpanded }: SidebarProps) => {
         <Link to="/">
           <img 
             src={isExpanded ? logoOpen : logoClosed} 
-            alt="Esplay Logo" 
+            alt="Assistente Studio Logo" 
             className={cn(
               "transition-all duration-300", 
               isExpanded ? "h-8" : "h-10 w-10 rounded-full object-cover"
