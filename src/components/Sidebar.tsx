@@ -12,7 +12,6 @@ const Sidebar = ({ isExpanded, setIsExpanded }: SidebarProps) => {
 
   const menuItems = [
     { icon: <Home size={20} />, name: 'Home', path: '/' },
-    { icon: <Medal size={20} />, name: 'Vôlei Sub 1.85', path: '/volei' },
     { icon: <ClipboardList size={20} />, name: 'Para Treinadores', path: '/aulas-volei' },
     { icon: <Volleyball size={20} />, name: 'Para Atletas', path: '/aulas-beach' },
     { icon: <Users size={20} />, name: 'Para Organizadores', path: '/organizadores' },
