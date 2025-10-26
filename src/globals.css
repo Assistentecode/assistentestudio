@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 227 68% 8%; /* #060c22 */
+    --foreground: 0 0% 100%; /* white */
+
+    --card: 227 68% 8%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 227 68% 8%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 5 100% 50%; /* #ff1700 */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 227 68% 8%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 227 68% 8%;
+    --muted-foreground: 0 0% 60%;
+
+    --accent: 227 68% 8%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 225 20% 25%;
+    --input: 225 20% 25%;
+    --ring: 5 100% 50%;
+
+    --radius: 0.5rem;
+  }
+ 
+  .dark {
+    /* Keeping dark mode consistent with root */
+    --background: 227 68% 8%;
+    --foreground: 0 0% 100%;
+
+    --card: 227 68% 8%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 227 68% 8%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 5 100% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 227 68% 8%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 227 68% 8%;
+    --muted-foreground: 0 0% 60%;
+
+    --accent: 227 68% 8%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 225 20% 25%;
+    --input: 225 20% 25%;
+    --ring: 5 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
