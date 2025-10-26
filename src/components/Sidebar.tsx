@@ -1,4 +1,4 @@
-import { Home, Medal, ClipboardList, Volleyball, BookOpen, Crown, Trophy, Users } from 'lucide-react';
+import { Home, Play, BookOpen, Crown } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 import { cn } from '@/lib/utils';
 
@@ -12,10 +12,10 @@ const Sidebar = ({ isExpanded, setIsExpanded }: SidebarProps) => {
 
   const menuItems = [
     { icon: <Home size={20} />, name: 'Home', path: '/' },
-    { icon: <ClipboardList size={20} />, name: 'Para Treinadores', path: '/aulas-volei' },
-    { icon: <Volleyball size={20} />, name: 'Para Atletas', path: '/aulas-beach' },
-    { icon: <Users size={20} />, name: 'Para Organizadores', path: '/organizadores' },
-    { icon: <Trophy size={20} />, name: 'Ranking', path: '/ranking' },
+    { icon: <Play size={20} />, name: 'Tela 01', path: '/aulas-volei' },
+    { icon: <Play size={20} />, name: 'Tela 02', path: '/aulas-beach' },
+    { icon: <Play size={20} />, name: 'Tela 03', path: '/organizadores' },
+    { icon: <Play size={20} />, name: 'Tela 04', path: '/ranking' },
     { icon: <BookOpen size={20} />, name: 'Cursos e mentorias', path: '/cursos' },
     { icon: <Crown size={20} />, name: 'Planos', path: '/planos' },
   ];

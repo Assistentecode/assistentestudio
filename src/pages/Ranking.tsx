@@ -23,7 +23,7 @@ const Ranking = () => {
       )}>
         <Navbar />
         <div className="p-8">
-          <h1 className="text-3xl font-bold text-white">Ranking</h1>
+          <h1 className="text-3xl font-bold text-white">Tela 04</h1>
           <p className="text-gray-400 mt-2">Página em planejamento e desenvolvimento.</p>
         </div>
       </main>
