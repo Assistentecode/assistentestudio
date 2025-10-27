@@ -61,7 +61,7 @@ const HeroSection = () => {
     >
       <div className="absolute inset-0 bg-black/50" />
       <div className="relative z-10 p-8 md:p-16 max-w-4xl mx-auto text-center">
-        <h1 className="text-[1.4rem] md:text-[2.5rem] font-bold uppercase tracking-tight font-helvetica-condensed mb-6 leading-tight">
+        <h1 className="text-[1.4rem] md:text-[2.5rem] font-bold uppercase tracking-tight font-helvetica-condensed mb-4 leading-tight">
           <span className="block md:hidden">
             A revolução das imagens<br />e vídeos com IA<br />já é uma realidade!
           </span>
@@ -70,34 +70,26 @@ const HeroSection = () => {
           </span>
         </h1>
         
-        {/* Ícones ilustrativos */}
-        <div className="flex justify-center items-center gap-6 md:gap-8 mb-6">
+        {/* Ícones ilustrativos slim */}
+        <div className="flex justify-center items-center gap-4 md:gap-6 mb-6">
           <div className="flex flex-col items-center group">
-            <div className="w-12 h-12 md:w-14 md:h-14 bg-blue-500 rounded-lg flex items-center justify-center mb-2 group-hover:bg-blue-600 transition-colors duration-200 shadow-lg">
-              <Type size={24} className="text-white" />
-            </div>
-            <span className="text-xs md:text-sm text-gray-300 font-medium">Texto</span>
+            <Type size={20} className="text-blue-400 mb-1 group-hover:text-blue-300 transition-colors duration-200" />
+            <span className="text-xs text-gray-300 font-medium">Texto</span>
           </div>
           
           <div className="flex flex-col items-center group">
-            <div className="w-12 h-12 md:w-14 md:h-14 bg-green-500 rounded-lg flex items-center justify-center mb-2 group-hover:bg-green-600 transition-colors duration-200 shadow-lg">
-              <Image size={24} className="text-white" />
-            </div>
-            <span className="text-xs md:text-sm text-gray-300 font-medium">Imagem</span>
+            <Image size={20} className="text-green-400 mb-1 group-hover:text-green-300 transition-colors duration-200" />
+            <span className="text-xs text-gray-300 font-medium">Imagem</span>
           </div>
           
           <div className="flex flex-col items-center group">
-            <div className="w-12 h-12 md:w-14 md:h-14 bg-red-500 rounded-lg flex items-center justify-center mb-2 group-hover:bg-red-600 transition-colors duration-200 shadow-lg">
-              <Video size={24} className="text-white" />
-            </div>
-            <span className="text-xs md:text-sm text-gray-300 font-medium">Vídeo</span>
+            <Video size={20} className="text-red-400 mb-1 group-hover:text-red-300 transition-colors duration-200" />
+            <span className="text-xs text-gray-300 font-medium">Vídeo</span>
           </div>
           
           <div className="flex flex-col items-center group">
-            <div className="w-12 h-12 md:w-14 md:h-14 bg-purple-500 rounded-lg flex items-center justify-center mb-2 group-hover:bg-purple-600 transition-colors duration-200 shadow-lg">
-              <Music size={24} className="text-white" />
-            </div>
-            <span className="text-xs md:text-sm text-gray-300 font-medium">Áudio</span>
+            <Music size={20} className="text-purple-400 mb-1 group-hover:text-purple-300 transition-colors duration-200" />
+            <span className="text-xs text-gray-300 font-medium">Áudio</span>
           </div>
         </div>
         
