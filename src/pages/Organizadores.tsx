@@ -21,7 +21,7 @@ const Organizadores = () => {
         isSidebarExpanded ? "md:ml-64" : "md:ml-20"
       )}>
         <div className="p-8">
-          <h1 className="text-3xl font-bold text-white">Tela 03</h1>
+          <h1 className="text-3xl font-bold text-white">Ferramentas</h1>
           <p className="text-gray-400 mt-2">Página em planejamento e desenvolvimento.</p>
         </div>
       </main>
