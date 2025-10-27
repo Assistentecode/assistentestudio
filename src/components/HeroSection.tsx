@@ -9,7 +9,7 @@ const HeroSection = () => {
     >
       <div className="absolute inset-0 bg-background/30" />
       <div className="relative z-10 p-8 md:p-16 max-w-3xl">
-        <h1 className="text-4xl md:text-6xl font-black uppercase tracking-tight font-helvetica-condensed leading-tight">
+        <h1 className="text-4xl md:text-6xl font-normal uppercase tracking-normal font-helvetica-condensed leading-tight">
           Vôlei por categorias de altura
         </h1>
         <p className="mt-4 text-lg text-gray-300 font-helvetica-condensed">
