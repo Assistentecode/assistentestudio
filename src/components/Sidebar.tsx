@@ -12,11 +12,11 @@ const Sidebar = ({ isExpanded, setIsExpanded }: SidebarProps) => {
 
   const menuItems = [
     { icon: <Home size={20} />, name: 'Home', path: '/' },
-    { icon: <Play size={20} />, name: 'Via Flow', path: '/aulas-volei' },
-    { icon: <MessageSquare size={20} />, name: 'Prompts', path: '/aulas-beach' },
-    { icon: <Bot size={20} />, name: 'Assistentes', path: '/organizadores' },
-    { icon: <Brain size={20} />, name: 'Modelos de IA', path: '/ranking' },
-    { icon: <BookOpen size={20} />, name: 'Cursos e mentorias', path: '/cursos' },
+    { icon: <Play size={20} />, name: 'Via Flow', path: '/via-flow' },
+    { icon: <MessageSquare size={20} />, name: 'Prompts', path: '/prompts' },
+    { icon: <Bot size={20} />, name: 'Assistentes', path: '/assistentes' },
+    { icon: <Brain size={20} />, name: 'Modelos de IA', path: '/modelos-ia' },
+    { icon: <BookOpen size={20} />, name: 'Cursos e mentorias', path: '/cursos-mentorias' },
     { icon: <Crown size={20} />, name: 'Planos', path: '/planos' },
   ];
 
