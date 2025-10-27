@@ -13,7 +13,7 @@ const HeroSection = () => {
           Aprenda e crie vídeos com IA
         </h1>
         <p className="mt-4 text-lg text-gray-300 font-helvetica-condensed">
-          Descubra aulas, cursos e mentorias exclusivas para atletas de todas as alturas. Eleve seu jogo para o próximo nível.
+          O Assistente Studio guia você do início ao fim com métodos, técnicas, e links de ferramentas que otimizam a produção de vídeos com IA.
         </p>
         <div className="mt-8 flex gap-4">
           <Button className="bg-primary hover:bg-primary/90 text-primary-foreground py-3 px-6 rounded-lg flex items-center text-lg font-helvetica-condensed">
