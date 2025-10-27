@@ -1,4 +1,4 @@
-import { Home, Play, BookOpen, Crown } from 'lucide-react';
+import { Home, Play, BookOpen, Crown, User } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 import { cn } from '@/lib/utils';
 
@@ -44,6 +44,7 @@ const Sidebar = ({ isExpanded, setIsExpanded }: SidebarProps) => {
           />
         </Link>
       </div>
+      
       <nav className="flex-1">
         <ul>
           {menuItems.map((item) => {
@@ -71,6 +72,25 @@ const Sidebar = ({ isExpanded, setIsExpanded }: SidebarProps) => {
           })}
         </ul>
       </nav>
+      
+      {/* Ícone de login no canto inferior */}
+      <div className="border-t border-white/10 pt-4">
+        <Link
+          to="/login"
+          className={cn(
+            "flex items-center p-2 rounded-lg hover:bg-white/10 transition-colors duration-200",
+            !isExpanded && "justify-center"
+          )}
+        >
+          <User size={20} />
+          <span className={cn(
+            "ml-4 font-medium whitespace-nowrap overflow-hidden transition-all duration-200",
+            isExpanded ? "w-full opacity-100" : "w-0 opacity-0"
+          )}>
+            Login
+          </span>
+        </Link>
+      </div>
     </aside>
   );
 };

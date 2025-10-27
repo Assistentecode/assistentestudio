@@ -1,6 +1,5 @@
 import { useState, useEffect } from 'react';
 import Sidebar from '@/components/Sidebar';
-import Navbar from '@/components/Navbar';
 import HeroSection from '@/components/HeroSection';
 import CardSection from '@/components/CardSection';
 import { cn } from '@/lib/utils';
@@ -23,7 +22,6 @@ const Index = () => {
         "flex-1 min-w-0 transition-all duration-300 ease-in-out",
         isSidebarExpanded ? "md:ml-64" : "md:ml-20"
       )}>
-        <Navbar />
         <HeroSection />
         <CardSection />
       </main>
