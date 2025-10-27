@@ -1,7 +1,19 @@
-import { Play } from 'lucide-react';
+import { Send, Sparkles } from 'lucide-react';
+import { useState } from 'react';
 import { Button } from '@/components/ui/button';
+import { Input } from '@/components/ui/input';
 
 const HeroSection = () => {
+  const [message, setMessage] = useState('');
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (message.trim()) {
+      console.log('Mensagem enviada:', message);
+      setMessage('');
+    }
+  };
+
   return (
     <section
       className="relative h-[60vh] bg-cover bg-center text-white flex items-center"
@@ -15,15 +27,27 @@ const HeroSection = () => {
         <p className="mt-4 text-lg text-gray-300 font-helvetica-condensed">
           O Assistente Studio guia você do início ao fim com métodos, técnicas, e links de ferramentas que otimizam a produção de vídeos com IA.
         </p>
-        <div className="mt-8 flex gap-4">
-          <Button className="bg-primary hover:bg-primary/90 text-primary-foreground py-3 px-6 rounded-lg flex items-center text-lg font-helvetica-condensed">
-            <Play className="mr-2" />
-            Assistir
-          </Button>
-          <Button variant="secondary" className="bg-gray-300 hover:bg-gray-400 text-black py-3 px-6 rounded-lg text-lg font-helvetica-condensed">
-            Mais informações
-          </Button>
-        </div>
+        
+        <form onSubmit={handleSubmit} className="mt-8">
+          <div className="relative max-w-2xl">
+            <div className="absolute left-3 top-1/2 -translate-y-1/2">
+              <Sparkles className="text-primary" size={20} />
+            </div>
+            <Input
+              type="text"
+              placeholder="Pergunte à IA como criar vídeos incríveis..."
+              value={message}
+              onChange={(e) => setMessage(e.target.value)}
+              className="pl-12 pr-24 py-4 bg-white/10 border-white/20 text-white placeholder:text-gray-400 focus:bg-white/15 focus:border-primary/50 backdrop-blur-sm text-lg"
+            />
+            <Button
+              type="submit"
+              className="absolute right-2 top-1/2 -translate-y-1/2 bg-primary hover:bg-primary/90 text-white px-4 py-2 h-10"
+            >
+              <Send size={18} />
+            </Button>
+          </div>
+        </form>
       </div>
     </section>
   );
