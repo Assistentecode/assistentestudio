@@ -14,8 +14,8 @@ const Sidebar = ({ isExpanded, setIsExpanded }: SidebarProps) => {
     { icon: <Home size={20} />, name: 'Home', path: '/' },
     { icon: <Play size={20} />, name: 'Via Flow', path: '/aulas-volei' },
     { icon: <Play size={20} />, name: 'Prompts', path: '/aulas-beach' },
-    { icon: <Play size={20} />, name: 'Ferramentas', path: '/organizadores' },
-    { icon: <Play size={20} />, name: 'Tela 04', path: '/ranking' },
+    { icon: <Play size={20} />, name: 'Apps', path: '/organizadores' },
+    { icon: <Play size={20} />, name: 'Modelos de IA', path: '/ranking' },
     { icon: <BookOpen size={20} />, name: 'Cursos e mentorias', path: '/cursos' },
     { icon: <Crown size={20} />, name: 'Planos', path: '/planos' },
   ];
