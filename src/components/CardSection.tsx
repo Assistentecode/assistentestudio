@@ -3,9 +3,9 @@ import { ChevronLeft, ChevronRight } from 'lucide-react';
 
 const cardsData = [
   { imageUrl: 'https://assistente.app/wp-content/uploads/2025/10/Via-Flow-01.jpg' },
-  { imageUrl: 'https://esplay.com.br/wp-content/uploads/2025/10/2.jpg' },
-  { imageUrl: 'https://esplay.com.br/wp-content/uploads/2025/10/3.jpg' },
-  { imageUrl: 'https://esplay.com.br/wp-content/uploads/2025/10/4.jpg' },
+  { imageUrl: 'https://assistente.app/wp-content/uploads/2025/10/Aulas-de-1.jpg' },
+  { imageUrl: 'https://assistente.app/wp-content/uploads/2025/10/Aulas-de-3.jpg' },
+  { imageUrl: 'https://assistente.app/wp-content/uploads/2025/10/Aulas-de-2.jpg' },
   { imageUrl: 'https://esplay.com.br/wp-content/uploads/2025/10/5.jpg' },
 ];
 
