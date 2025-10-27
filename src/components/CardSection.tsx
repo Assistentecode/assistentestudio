@@ -2,7 +2,7 @@ import { useState, useRef, useEffect } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 
 const cardsData = [
-  { imageUrl: 'https://esplay.com.br/wp-content/uploads/2025/10/1.jpg' },
+  { imageUrl: 'https://assistente.app/wp-content/uploads/2025/10/Via-Flow-01.jpg' },
   { imageUrl: 'https://esplay.com.br/wp-content/uploads/2025/10/2.jpg' },
   { imageUrl: 'https://esplay.com.br/wp-content/uploads/2025/10/3.jpg' },
   { imageUrl: 'https://esplay.com.br/wp-content/uploads/2025/10/4.jpg' },
