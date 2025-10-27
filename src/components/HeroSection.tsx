@@ -1,4 +1,4 @@
-import { Send, Sparkles, ChevronRight } from 'lucide-react';
+import { Send, Sparkles, ChevronRight, Type, Image, Video, Music } from 'lucide-react';
 import { useState, useRef, useEffect } from 'react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -69,6 +69,38 @@ const HeroSection = () => {
             A revolução das imagens e vídeos<br />com IA já é uma realidade!
           </span>
         </h1>
+        
+        {/* Ícones ilustrativos */}
+        <div className="flex justify-center items-center gap-6 md:gap-8 mb-6">
+          <div className="flex flex-col items-center group">
+            <div className="w-12 h-12 md:w-14 md:h-14 bg-blue-500 rounded-lg flex items-center justify-center mb-2 group-hover:bg-blue-600 transition-colors duration-200 shadow-lg">
+              <Type size={24} className="text-white" />
+            </div>
+            <span className="text-xs md:text-sm text-gray-300 font-medium">Texto</span>
+          </div>
+          
+          <div className="flex flex-col items-center group">
+            <div className="w-12 h-12 md:w-14 md:h-14 bg-green-500 rounded-lg flex items-center justify-center mb-2 group-hover:bg-green-600 transition-colors duration-200 shadow-lg">
+              <Image size={24} className="text-white" />
+            </div>
+            <span className="text-xs md:text-sm text-gray-300 font-medium">Imagem</span>
+          </div>
+          
+          <div className="flex flex-col items-center group">
+            <div className="w-12 h-12 md:w-14 md:h-14 bg-red-500 rounded-lg flex items-center justify-center mb-2 group-hover:bg-red-600 transition-colors duration-200 shadow-lg">
+              <Video size={24} className="text-white" />
+            </div>
+            <span className="text-xs md:text-sm text-gray-300 font-medium">Vídeo</span>
+          </div>
+          
+          <div className="flex flex-col items-center group">
+            <div className="w-12 h-12 md:w-14 md:h-14 bg-purple-500 rounded-lg flex items-center justify-center mb-2 group-hover:bg-purple-600 transition-colors duration-200 shadow-lg">
+              <Music size={24} className="text-white" />
+            </div>
+            <span className="text-xs md:text-sm text-gray-300 font-medium">Áudio</span>
+          </div>
+        </div>
+        
         <p className="mt-4 text-base md:text-lg text-gray-200 font-helvetica-condensed mb-8 max-w-2xl mx-auto leading-relaxed">
           O Assistente Studio guia você do início ao fim com métodos, técnicas,<br />e links de ferramentas que otimizam a produção de imagens e vídeos com a IA.
         </p>
