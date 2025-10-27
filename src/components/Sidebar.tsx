@@ -13,7 +13,7 @@ const Sidebar = ({ isExpanded, setIsExpanded }: SidebarProps) => {
   const menuItems = [
     { icon: <Home size={20} />, name: 'Home', path: '/' },
     { icon: <Play size={20} />, name: 'Via Flow', path: '/aulas-volei' },
-    { icon: <Play size={20} />, name: 'Tela 02', path: '/aulas-beach' },
+    { icon: <Play size={20} />, name: 'Prompts', path: '/aulas-beach' },
     { icon: <Play size={20} />, name: 'Tela 03', path: '/organizadores' },
     { icon: <Play size={20} />, name: 'Tela 04', path: '/ranking' },
     { icon: <BookOpen size={20} />, name: 'Cursos e mentorias', path: '/cursos' },
