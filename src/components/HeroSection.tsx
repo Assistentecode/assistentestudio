@@ -21,8 +21,8 @@ const HeroSection = () => {
     >
       <div className="absolute inset-0 bg-black/50" />
       <div className="relative z-10 p-8 md:p-16 max-w-4xl mx-auto text-center">
-        <h1 className="text-3xl md:text-5xl font-bold uppercase tracking-tight font-helvetica-condensed mb-6 leading-tight">
-          A revolução dos vídeos com IA<br />já é uma realidade!
+        <h1 className="text-2xl md:text-4xl font-bold uppercase tracking-tight font-helvetica-condensed mb-6 leading-tight">
+          A revolução dos vídeos<br />com IA já é uma realidade!
         </h1>
         <p className="mt-4 text-base md:text-lg text-gray-200 font-helvetica-condensed mb-8 max-w-2xl mx-auto leading-relaxed">
           O Assistente Studio guia você do início ao fim com métodos, técnicas,<br />e links de ferramentas que otimizam a produção de imagens e vídeos com a IA.
