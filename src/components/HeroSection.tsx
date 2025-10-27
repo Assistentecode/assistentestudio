@@ -43,7 +43,7 @@ const HeroSection = () => {
               placeholder="Pergunte à IA como criar vídeos incríveis..."
               value={message}
               onChange={(e) => setMessage(e.target.value)}
-              className="pl-12 pr-24 py-4 bg-white/10 border-white/20 text-white placeholder:text-gray-400 focus:bg-white/15 focus:border-primary/50 backdrop-blur-sm text-lg"
+              className="pl-12 pr-24 py-4 bg-white/25 border-white/30 text-white placeholder:text-gray-300 focus:bg-white/30 focus:border-primary/60 backdrop-blur-sm text-lg"
             />
             <Button
               type="submit"
