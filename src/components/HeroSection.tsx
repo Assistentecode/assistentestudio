@@ -7,7 +7,7 @@ const HeroSection = () => {
       className="relative h-[60vh] bg-cover bg-center text-white flex items-center"
       style={{ backgroundImage: "url('https://assistente.app/wp-content/uploads/2025/10/Homem-na-chuva-01.jpg')" }}
     >
-      <div className="absolute inset-0 bg-background/60" />
+      <div className="absolute inset-0 bg-background/30" />
       <div className="relative z-10 p-8 md:p-16 max-w-3xl">
         <h1 className="text-4xl md:text-6xl font-bold uppercase tracking-wider font-bebas">
           Vôlei por categorias de altura
