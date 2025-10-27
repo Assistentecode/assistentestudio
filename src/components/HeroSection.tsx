@@ -5,7 +5,7 @@ const HeroSection = () => {
   return (
     <section
       className="relative h-[60vh] bg-cover bg-center text-white flex items-center"
-      style={{ backgroundImage: "url('https://esplay.com.br/wp-content/uploads/2025/09/Img-IA-Esplay-27-1.png')" }}
+      style={{ backgroundImage: "url('https://assistente.app/wp-content/uploads/2025/10/Homem-na-chuva-01.jpg')" }}
     >
       <div className="absolute inset-0 bg-background/60" />
       <div className="relative z-10 p-8 md:p-16 max-w-3xl">
