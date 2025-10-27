@@ -66,7 +66,7 @@ const HeroSection = () => {
             A revolução do<br />audiovisual com IA<br />já é uma realidade!
           </span>
           <span className="hidden md:block">
-            A revolução do audiovisual com IA<br />já é uma realidade!
+            A revolução do audiovisual<br />com IA já é uma realidade!
           </span>
         </h1>
         
