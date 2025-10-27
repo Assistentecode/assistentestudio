@@ -16,20 +16,20 @@ const HeroSection = () => {
 
   return (
     <section
-      className="relative h-[84vh] bg-cover bg-center text-white flex items-center"
+      className="relative h-[84vh] bg-cover bg-center text-white flex items-center justify-center"
       style={{ backgroundImage: "url('https://assistente.app/wp-content/uploads/2025/10/H-01.jpg')" }}
     >
-      <div className="absolute inset-0 bg-background/30" />
-      <div className="relative z-10 p-8 md:p-16 max-w-3xl">
-        <h1 className="text-4xl md:text-6xl font-bold uppercase tracking-wider font-helvetica-condensed">
+      <div className="absolute inset-0 bg-black/50" />
+      <div className="relative z-10 p-8 md:p-16 max-w-4xl mx-auto text-center">
+        <h1 className="text-4xl md:text-6xl font-bold uppercase tracking-wider font-helvetica-condensed mb-6">
           Aprenda e crie vídeos com IA
         </h1>
-        <p className="mt-4 text-lg text-gray-300 font-helvetica-condensed">
+        <p className="mt-4 text-lg md:text-xl text-gray-200 font-helvetica-condensed mb-8 max-w-2xl mx-auto">
           O Assistente Studio guia você do início ao fim com métodos, técnicas, e links de ferramentas que otimizam a produção de vídeos com IA.
         </p>
         
-        <form onSubmit={handleSubmit} className="mt-8">
-          <div className="relative max-w-2xl">
+        <form onSubmit={handleSubmit} className="mt-8 max-w-2xl mx-auto">
+          <div className="relative">
             <div className="absolute left-3 top-1/2 -translate-y-1/2">
               <Sparkles className="text-primary" size={20} />
             </div>
