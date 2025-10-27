@@ -81,7 +81,7 @@ const CardSection = () => {
     <section className="py-8 px-0 md:px-0 relative w-full">
       <div className="px-4 md:px-8">
         <h2 className="text-2xl font-bold text-white uppercase tracking-wider mb-4 font-bebas">
-          Métodos e Técnicas de IA
+          Métodos e Técnicas de <span className="inline-block bg-white text-black px-2 py-1 rounded">IA</span>
         </h2>
       </div>
       
