@@ -24,8 +24,8 @@ const HeroSection = () => {
         <h1 className="text-3xl md:text-5xl font-bold uppercase tracking-tight font-helvetica-condensed mb-6 leading-tight">
           A nova era dos vídeos<br />com IA chegou!
         </h1>
-        <p className="mt-4 text-lg md:text-xl text-gray-200 font-helvetica-condensed mb-8 max-w-2xl mx-auto">
-          O Assistente Studio guia você do início ao fim com métodos, técnicas, e links de ferramentas que otimizam a produção de imagens e vídeos com a IA.
+        <p className="mt-4 text-base md:text-lg text-gray-200 font-helvetica-condensed mb-8 max-w-2xl mx-auto leading-relaxed">
+          O Assistente Studio guia você do início ao fim com métodos, técnicas,<br />e links de ferramentas que otimizam a produção de imagens e vídeos com a IA.
         </p>
         
         <form onSubmit={handleSubmit} className="mt-8 max-w-2xl mx-auto">
