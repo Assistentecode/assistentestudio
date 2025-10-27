@@ -1,4 +1,4 @@
-import { Home, Play, BookOpen, Crown, User, MessageSquare, Grid3X3, Brain } from 'lucide-react';
+import { Home, Play, BookOpen, Crown, User, MessageSquare, Grid3X3, Brain, Bot } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 import { cn } from '@/lib/utils';
 
@@ -14,7 +14,7 @@ const Sidebar = ({ isExpanded, setIsExpanded }: SidebarProps) => {
     { icon: <Home size={20} />, name: 'Home', path: '/' },
     { icon: <Play size={20} />, name: 'Via Flow', path: '/aulas-volei' },
     { icon: <MessageSquare size={20} />, name: 'Prompts', path: '/aulas-beach' },
-    { icon: <Grid3X3 size={20} />, name: 'Apps', path: '/organizadores' },
+    { icon: <Bot size={20} />, name: 'Assistentes', path: '/organizadores' },
     { icon: <Brain size={20} />, name: 'Modelos de IA', path: '/ranking' },
     { icon: <BookOpen size={20} />, name: 'Cursos e mentorias', path: '/cursos' },
     { icon: <Crown size={20} />, name: 'Planos', path: '/planos' },
