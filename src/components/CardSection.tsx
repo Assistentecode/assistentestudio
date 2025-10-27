@@ -6,7 +6,7 @@ const cardsData = [
   { imageUrl: 'https://assistente.app/wp-content/uploads/2025/10/Aulas-de-1.jpg' },
   { imageUrl: 'https://assistente.app/wp-content/uploads/2025/10/Aulas-de-3.jpg' },
   { imageUrl: 'https://assistente.app/wp-content/uploads/2025/10/Aulas-de-2.jpg' },
-  { imageUrl: 'https://esplay.com.br/wp-content/uploads/2025/10/5.jpg' },
+  { imageUrl: 'https://assistente.app/wp-content/uploads/2025/10/Aulas-de-4.jpg' },
 ];
 
 const SportCard = ({ imageUrl }: { imageUrl: string }) => (
