@@ -21,12 +21,12 @@ const HeroSection = () => {
     >
       <div className="absolute inset-0 bg-black/50" />
       <div className="relative z-10 p-8 md:p-16 max-w-4xl mx-auto text-center">
-        <h1 className="text-[1.56rem] md:text-[2.88rem] font-bold uppercase tracking-tight font-helvetica-condensed mb-6 leading-tight">
+        <h1 className="text-[1.4rem] md:text-[2.5rem] font-bold uppercase tracking-tight font-helvetica-condensed mb-6 leading-tight">
           <span className="block md:hidden">
-            A revolução dos<br />vídeos com IA<br />já é uma realidade!
+            A revolução das imagens<br />e vídeos com IA<br />já é uma realidade!
           </span>
           <span className="hidden md:block">
-            A revolução dos vídeos<br />com IA já é uma realidade!
+            A revolução das imagens e vídeos<br />com IA já é uma realidade!
           </span>
         </h1>
         <p className="mt-4 text-base md:text-lg text-gray-200 font-helvetica-condensed mb-8 max-w-2xl mx-auto leading-relaxed">
