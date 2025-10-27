@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@import url('https://fonts.cdnfonts.com/css/helvetica-now-condensed');
 
 @tailwind base;
 @tailwind components;
@@ -75,6 +75,7 @@
   }
   body {
     @apply bg-background text-foreground;
+    font-family: 'Helvetica Now Condensed', sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }

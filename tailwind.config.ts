@@ -20,6 +20,7 @@ export default {
     extend: {
       fontFamily: {
         bebas: ['"Bebas Neue"', 'sans-serif'],
+        'helvetica-condensed': ['"Helvetica Now Condensed"', 'sans-serif'],
       },
       colors: {
         border: "hsl(var(--border))",
