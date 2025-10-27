@@ -10,7 +10,7 @@ const HeroSection = () => {
       <div className="absolute inset-0 bg-background/30" />
       <div className="relative z-10 p-8 md:p-16 max-w-3xl">
         <h1 className="text-4xl md:text-6xl font-bold uppercase tracking-wider font-helvetica-condensed">
-          Vôlei por categorias de altura
+          Aprenda e crie vídeos com IA do zero ao resultado final
         </h1>
         <p className="mt-4 text-lg text-gray-300 font-helvetica-condensed">
           Descubra aulas, cursos e mentorias exclusivas para atletas de todas as alturas. Eleve seu jogo para o próximo nível.
